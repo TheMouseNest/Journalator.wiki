@@ -5,14 +5,14 @@ This API is stable and no breaking changes are anticipated.
 Set `callerID` to a string of the name of your add-on.
 
 ```lua
--- Returns the last scanned price for an item identified by itemID
--- Returns the price in coppers, or nil if one wasn't found
+-- Returns how many postings on the auction house of a given
+-- item identified by item name have failed
 --   callerID: string
 --   itemName: string
 Journalator.API.v1.GetRealmFailureCountByItemName(callerID, itemName)
 
--- Returns the last scanned price for an item identified by itemLink
--- Returns the price in coppers, or nil if one wasn't found
+-- Returns how many postings on the auction house of a given
+-- item identified by item name have succeeded
 --   callerID: string
 --   itemName: string
 Journalator.API.v1.GetRealmSuccessCountByItemName(callerID, itemName)
