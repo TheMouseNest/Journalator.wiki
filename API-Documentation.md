@@ -1,6 +1,6 @@
 This API is stable and no breaking changes are anticipated.
 
-# Current API (2022 onwards, Alpha only)
+# Current API (November 2022 onwards)
 
 Set `callerID` to a string of the name of your add-on.
 
