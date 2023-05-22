@@ -27,7 +27,7 @@ Journalator.API.v1.GetRealmLastSoldByItemName(callerID, itemName)
 -- Returns the price in coppers, or nil if one wasn't found
 --   callerID: string
 --   itemID  : number
-Journalator.API.v1.GetRealmLastPurchasedByItemName(callerID, itemName)
+Journalator.API.v1.GetRealmLastBoughtByItemName(callerID, itemName)
 ```
 # March 2023
 ```lua
