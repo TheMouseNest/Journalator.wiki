@@ -28,11 +28,15 @@ Journalator.API.v1.GetRealmLastSoldByItemName(callerID, itemName)
 --   callerID: string
 --   itemID  : number
 Journalator.API.v1.GetRealmLastPurchasedByItemName(callerID, itemName)
-
+```
+# May 2023
+```lua
 Journalator.API.v1.GetRealmMeanBoughtByItemName(callerID, itemName)
 Journalator.API.v1.GetRealmMeanBoughtByItemLink(callerID, itemLink)
+
 Journalator.API.v1.GetRealmMinBoughtByItemName(callerID, itemName)
 Journalator.API.v1.GetRealmMinBoughtByItemLink(callerID, itemLink)
+
 Journalator.API.v1.GetRealmMaxBoughtByItemName(callerID, itemName)
 Journalator.API.v1.GetRealmMaxBoughtByItemLink(callerID, itemLink)
 
